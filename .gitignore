@@ -25,3 +25,9 @@
 .env
 
 .DS_Store
+
+# Frontend (Vue / Node)
+node_modules/
+dist/
+.env.*
+!.env.example
