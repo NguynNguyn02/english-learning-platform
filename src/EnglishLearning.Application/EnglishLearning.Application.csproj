@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MassTransit" Version="8.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnglishLearning.Domain\EnglishLearning.Domain.csproj" />
+    <ProjectReference Include="..\EnglishLearning.Infrastructure\EnglishLearning.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
